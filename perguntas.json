@@ -1,0 +1,102 @@
+[
+  {
+    "pergunta": "Qual é a principal característica que define a comunicação formal no ambiente corporativo?",
+    "opcoes": [
+      "O uso predominante de gírias e expressões regionais.",
+      "A total ausência de estruturas hierárquicas nas mensagens.",
+      "A obediência a normas gramaticais e padrões profissionais estabelecidos.",
+      "A priorização da velocidade da entrega em detrimento da clareza."
+    ],
+    "correta": "A obediência a normas gramaticais e padrões profissionais estabelecidos."
+  },
+  {
+    "pergunta": "Em que situação a comunicação informal é mais comumente aceitável em uma empresa?",
+    "opcoes": [
+      "No envio de relatórios de auditoria externa.",
+      "Em interações sociais casuais entre colegas de mesmo nível hierárquico.",
+      "Na redação de atas de reuniões de diretoria.",
+      "Em comunicados oficiais sobre demissões e contratações."
+    ],
+    "correta": "Em interações sociais casuais entre colegas de mesmo nível hierárquico."
+  },
+  {
+    "pergunta": "Qual é um dos principais objetivos da comunicação formal dentro das organizações?",
+    "opcoes": [
+      "Promover a propagação de boatos e fofocas no corredor.",
+      "Garantir o registro oficial e a rastreabilidade das informações estratégicas.",
+      "Dificultar o entendimento dos processos pelos novos funcionários.",
+      "Substituir completamente o diálogo verbal por documentos escritos."
+    ],
+    "correta": "Garantir o registro oficial e a rastreabilidade das informações estratégicas."
+  },
+  {
+    "pergunta": "Sobre os recursos linguísticos adequados à comunicação formal, assinale a opção correta:",
+    "opcoes": [
+      "Deve-se utilizar o 'internetês' (ex: 'vc', 'tbm', 'pq') para ganhar tempo.",
+      "O uso de termos técnicos deve ser excessivo, mesmo que o receptor não os conheça.",
+      "A clareza, a concisão e a norma culta da língua são fundamentais.",
+      "Adjetivos subjetivos e opiniões pessoais devem prevalecer sobre os fatos."
+    ],
+    "correta": "A clareza, a concisão e a norma culta da língua são fundamentais."
+  },
+  {
+    "pergunta": "A comunicação informal, embora útil para o clima organizacional, apresenta como risco:",
+    "opcoes": [
+      "A criação de um ambiente excessivamente rígido.",
+      "A distorção de informações através da 'rádio peão'.",
+      "O aumento desnecessário da burocracia documental.",
+      "A melhoria imediata da produtividade técnica."
+    ],
+    "correta": "A distorção de informações através da 'rádio peão'."
+  },
+  {
+    "pergunta": "Qual pronome de tratamento é frequentemente associado à formalidade em e-mails corporativos dirigidos a autoridades ou cargos elevados?",
+    "opcoes": [
+      "Você",
+      "Tu",
+      "Vossa Senhoria",
+      "E aí"
+    ],
+    "correta": "Vossa Senhoria"
+  },
+  {
+    "pergunta": "O que caracteriza a 'concisão' na escrita formal?",
+    "opcoes": [
+      "Escrever o máximo de palavras possível para demonstrar conhecimento.",
+      "Transmitir a mensagem com o mínimo de palavras necessárias, sem perder o sentido.",
+      "Utilizar frases extremamente longas e complexas.",
+      "Omitir informações importantes para que o texto fique curto."
+    ],
+    "correta": "Transmitir a mensagem com o mínimo de palavras necessárias, sem perder o sentido."
+  },
+  {
+    "pergunta": "Dentre os canais abaixo, qual é considerado um canal de comunicação formal?",
+    "opcoes": [
+      "Conversa informal no café.",
+      "Grupo de WhatsApp de amigos do trabalho para organizar o futebol.",
+      "Memorando interno ou Intranet corporativa.",
+      "Comentário em postagem pessoal de rede social."
+    ],
+    "correta": "Memorando interno ou Intranet corporativa."
+  },
+  {
+    "pergunta": "Como a comunicação formal auxilia na resolução de conflitos?",
+    "opcoes": [
+      "Ignorando os problemas até que eles desapareçam.",
+      "Estabelecendo regras claras e documentando os acordos feitos.",
+      "Permitindo que apenas uma das partes se expresse livremente.",
+      "Utilizando sarcasmo para aliviar a tensão do ambiente."
+    ],
+    "correta": "Estabelecendo regras claras e documentando os acordos feitos."
+  },
+  {
+    "pergunta": "O uso de gírias em um e-mail para um cliente externo pode causar qual impacto?",
+    "opcoes": [
+      "Demonstra modernidade e agilidade da empresa.",
+      "Cria uma conexão imediata de amizade profunda.",
+      "Transmite falta de profissionalismo e pode gerar má interpretação.",
+      "Não causa impacto algum, pois o que importa é o preço do produto."
+    ],
+    "correta": "Transmite falta de profissionalismo e pode gerar má interpretação."
+  }
+]
